@@ -1,0 +1,12 @@
+{
+  "review-phim": {
+    "name": "Review Phim",
+    "file": "review-phim.npy",
+    "created": "2026-06-27T16:26:34",
+    "source": "test.mp3",
+    "shape": [
+      197,
+      16
+    ]
+  }
+}

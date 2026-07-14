@@ -1,0 +1,38 @@
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+# Cấu hình app chứa API key thật — dùng gui/config.example.json làm mẫu
+gui/config.json
+
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Whisper model cache
+*.pt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Video input/output — file nặng, không đẩy lên GitHub (giữ thư mục rỗng)
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# Thư mục test tạm (clip + SRT do OCR sinh ra)
+test_ocr/
